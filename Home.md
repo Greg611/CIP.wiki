@@ -1,1 +1,2 @@
-Welcome to the CIP wiki!
+# Welcome to the CIP wiki!
+* [[User|User]]
