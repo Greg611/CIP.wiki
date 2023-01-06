@@ -3,4 +3,4 @@
 * [[Movie|Movie]]
 * [[Tags|Tags]]
 * [[Collection|Collection]]
-* [[Cast|Cast]]
+* [[CastMember|CastMember]]
