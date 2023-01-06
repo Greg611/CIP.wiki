@@ -1,4 +1,4 @@
-# Tulajdonságok:
+Tulajdonságok:
 
 |Típus|Név|GET|SET|
 |---|---|---|---|
