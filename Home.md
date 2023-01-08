@@ -1,14 +1,14 @@
 # Ez a beadandó wiki!
 A program célja, hogy a felhasználók az adatbázisban található filmekből saját gyűjteményeket tudjanak létrehozni. Ezeket később képesek módosítani, kilistázni, törölni belőlük filmeket vagy akár teljes gyűjteményeket törölni.
 
-Felhasználóként bejelentkezve megtekinthetik a saját adataikat és az általuk létrehozott gyűjteményeket.
+Felhasználóként( [[User|User]] ) bejelentkezve megtekinthetik a saját adataikat és az általuk létrehozott gyűjteményeket.
 A felhasználói műveletek mind regisztrációhoz vannak kötve.
 * [[Regisztrácó|Regisztráció]]
 
-
-* [[User|User]]
+Ha a felhasználó a gyűjteményre( [[Collection|Collection]] ) kattint megtekintheti a benne lévő filmeket.
+A gyűjteményeken kívül a felhasználó meg tudja nézni az adatbázisban lévő összes filmet, ha pedig rákattint egy filmre akkor a film adatai is láthatóvá válnak( [[Movie|Movie]] ).
+* 
 * [[Admin|Admin]]
-* [[Movie|Movie]]
+* 
 * [[Tags|Tags]]
-* [[Collection|Collection]]
 * [[CastMember|CastMember]]
