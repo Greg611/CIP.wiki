@@ -1,4 +1,5 @@
-# Welcome to the CIP wiki!
+# Ez a beadandó wiki!
+## Mobel réteg osztályai:
 * [[User|User]]
 * [[Admin|Admin]]
 * [[Movie|Movie]]
