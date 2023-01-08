@@ -19,6 +19,6 @@ A gyűjteményeken kívül a felhasználó meg tudja nézni az adatbázisban lé
 
 ## Admin műveletek
 
-Ha adminként jelentkezik be egy felhasználó, akkor minden film, szinész, tag és rendező adatlapja melletti szerkesztés ikonra kattintva tudja azokat szerkeszteni. A szerkesztés gomb melletti + jelre kattintva tud létrehozni újabb példányt.
+Ha adminként jelentkezik be egy felhasználó, akkor minden film, szinész, tag és rendező adatlapja melletti szerkesztés ikonra kattintva tudja azokat szerkeszteni. Az oldal jobb felső sarkában lévő + jelre kattintva tud létrehozni újabb példányt.
 Képes továbbá kilistázni az összes felhasználót és azok tulajdonságait.
 * [[Admin|Admin]]
