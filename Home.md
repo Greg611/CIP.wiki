@@ -11,7 +11,7 @@ Ha a felhasználó a gyűjteményre( [[Collection|Collection]] ) kattint megteki
 A gyűjteményeken kívül a felhasználó meg tudja nézni az adatbázisban lévő összes filmet, ha pedig rákattint egy filmre akkor a film adatai is láthatóvá válnak( [[Movie|Movie]] ).
 
 ### Filmek adatai:
-* Rendező(k)
+* Rendező(k) ( [[CastMember|CastMember]] )
 * Stábtagok( [[CastMember|CastMember]] )
 * Movie entitás adatai( [[Movie|Movie]] )
 * A filmhez tartozó tag-ek( [[Tags|Tags]] )
