@@ -14,6 +14,11 @@ A gyűjteményeken kívül a felhasználó meg tudja nézni az adatbázisban lé
 * Rendező(k)
 * Stábtagok( [[CastMember|CastMember]] )
 * Movie entitás adatai( [[Movie|Movie]] )
-* A filmhez tartozó cimkék( [[Tags|Tags]] )
+* A filmhez tartozó tag-ek( [[Tags|Tags]] )
 
+
+## Admin műveletek
+
+Ha adminként jelentkezik be egy felhasználó, akkor minden film, szinész, tag és rendező adatlapja melletti szerkesztés ikonra kattintva tudja azokat szerkeszteni. A szerkesztés gomb melletti + jelre kattintva tud létrehozni újabb példányt.
+Képes továbbá kilistázni az összes felhasználót és azok tulajdonságait.
 * [[Admin|Admin]]
