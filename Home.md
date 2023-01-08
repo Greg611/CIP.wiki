@@ -5,7 +5,7 @@ A program célja, hogy a felhasználók az adatbázisban található filmekből 
 
 Felhasználóként( [[User|User]] ) bejelentkezve megtekinthetik a saját adataikat és az általuk létrehozott gyűjteményeket.
 A felhasználói műveletek mind regisztrációhoz vannak kötve.
-* [[Regisztrácó|Regisztráció]]
+* [[Regisztráció|Regisztráció]]
 
 Ha a felhasználó a gyűjteményre( [[Collection|Collection]] ) kattint megtekintheti a benne lévő filmeket.
 A gyűjteményeken kívül a felhasználó meg tudja nézni az adatbázisban lévő összes filmet, ha pedig rákattint egy filmre akkor a film adatai is láthatóvá válnak( [[Movie|Movie]] ).
